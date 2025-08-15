@@ -1,0 +1,17 @@
+{
+  "cxxNamespace": ["kobureadiumrn"],
+  "ios": {
+    "iosModuleName": "KobuReadiumRn"
+  },
+  "android": {
+    "androidNamespace": ["kobureadiumrn"],
+    "androidCxxLibName": "kobureadiumrn"
+  },
+  "autolinking": {
+    "KobuReadiumRn": {
+      "swift": "HybridKobuReadiumRn",
+      "kotlin": "HybridKobuReadiumRn"
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
