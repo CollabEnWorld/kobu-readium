@@ -1,15 +1,6 @@
-import type {
-  HybridView,
-  HybridViewMethods,
-  HybridViewProps,
-} from 'react-native-nitro-modules';
+import type { HybridObject } from 'react-native-nitro-modules';
 
-export interface KobuReadiumRnProps extends HybridViewProps {
-  color: string;
+export interface KobuReadiumRn
+  extends HybridObject<{ ios: 'swift'; android: 'kotlin' }> {
+  multiply(a: number, b: number): number;
 }
-export interface KobuReadiumRnMethods extends HybridViewMethods {}
-
-export type KobuReadiumRn = HybridView<
-  KobuReadiumRnProps,
-  KobuReadiumRnMethods
->;

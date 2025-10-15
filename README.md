@@ -1,6 +1,6 @@
 # kobu-readium-rn
 
-Readium Implementation For React Native
+Readium React Native implementation
 
 ## Installation
 
@@ -16,11 +16,11 @@ npm install kobu-readium-rn react-native-nitro-modules
 
 
 ```js
-import { KobuReadiumRnView } from "kobu-readium-rn";
+import { multiply } from 'kobu-readium-rn';
 
 // ...
 
-<KobuReadiumRnView color="tomato" />
+const result = multiply(3, 7);
 ```
 
 

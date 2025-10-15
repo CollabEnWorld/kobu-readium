@@ -1,6 +1,4 @@
 buildscript {
-  ext.readium_version = '3.1.1'
-
   ext.getExtOrDefault = {name ->
     return rootProject.ext.has(name) ? rootProject.ext.get(name) : project.properties['KobuReadiumRn_' + name]
   }
@@ -127,9 +125,4 @@ dependencies {
   implementation "com.facebook.react:react-android"
   implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
   implementation project(":react-native-nitro-modules")
-  implementation "org.readium.kotlin-toolkit:readium-shared:$readium_version"
-  implementation "org.readium.kotlin-toolkit:readium-streamer:$readium_version"
-  implementation "org.readium.kotlin-toolkit:readium-navigator:$readium_version"
-  implementation "org.readium.kotlin-toolkit:readium-opds:$readium_version"
-  implementation "org.readium.kotlin-toolkit:readium-lcp:$readium_version"
 }

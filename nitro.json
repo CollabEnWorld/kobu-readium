@@ -9,8 +9,8 @@
   },
   "autolinking": {
     "KobuReadiumRn": {
-      "swift": "HybridKobuReadiumRn",
-      "kotlin": "HybridKobuReadiumRn"
+      "swift": "KobuReadiumRn",
+      "kotlin": "KobuReadiumRn"
     }
   },
   "ignorePaths": ["node_modules"]

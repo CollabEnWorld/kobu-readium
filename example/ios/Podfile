@@ -1,9 +1,5 @@
 ENV['RCT_NEW_ARCH_ENABLED'] = '1'
 
-# Readium Swift Toolkit podspecs source
-source 'https://github.com/readium/podspecs'
-source 'https://cdn.cocoapods.org/'
-
 # Resolve react_native_pods.rb with node to allow for hoisting
 require Pod::Executable.execute_command('node', ['-p',
   'require.resolve(
@@ -23,23 +19,11 @@ end
 target 'KobuReadiumRnExample' do
   config = use_native_modules!
 
-
-  # Enable modular headers for Swift pod integration
-  use_modular_headers!
-
   use_react_native!(
     :path => config[:reactNativePath],
     # An absolute path to your application root.
     :app_path => "#{Pod::Config.instance.installation_root}/.."
   )
-
-  # Readium Swift Toolkit dependencies
-  pod 'ReadiumShared', '~> 3.3.0'
-  pod 'ReadiumStreamer', '~> 3.3.0'
-  pod 'ReadiumNavigator', '~> 3.3.0'
-  pod 'ReadiumOPDS', '~> 3.3.0'
-  # Note: ReadiumLCP requires special setup with EDRLab - uncomment if you have access
-  # pod 'ReadiumLCP', '~> 3.3.0'
 
   post_install do |installer|
     # https://github.com/facebook/react-native/blob/main/packages/react-native/scripts/react_native_pods.rb#L197-L202
